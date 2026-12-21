@@ -3,7 +3,7 @@
 
 package:
   name: r-pulsar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fd003fefee889de4ef403b8d23b6d95868ec89621e2135f2c9e444e0ef00aa55
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
